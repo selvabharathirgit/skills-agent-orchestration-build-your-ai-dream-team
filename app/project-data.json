@@ -1,0 +1,44 @@
+{
+  "projects": [
+    {
+      "name": "Contributor Hub",
+      "owner": "Maya Chen",
+      "status": "Active",
+      "recentActivity": "Published the new onboarding checklist",
+      "priority": "High",
+      "summary": "Making it easier for every contributor to find context and make a first contribution."
+    },
+    {
+      "name": "Release Radar",
+      "owner": "Jordan Ellis",
+      "status": "At risk",
+      "recentActivity": "Dependency review surfaced two upgrade blockers",
+      "priority": "High",
+      "summary": "Keeping upcoming releases predictable with a shared view of milestones and risks."
+    },
+    {
+      "name": "Design System Refresh",
+      "owner": "Priya Nair",
+      "status": "Active",
+      "recentActivity": "Completed accessible form and table patterns",
+      "priority": "Medium",
+      "summary": "Creating a dependable, accessible visual foundation for the team’s product surfaces."
+    },
+    {
+      "name": "API Documentation",
+      "owner": "Leo Martinez",
+      "status": "Planning",
+      "recentActivity": "Collected feedback from three service owners",
+      "priority": "Medium",
+      "summary": "Turning API knowledge into clear, searchable guidance for internal builders."
+    },
+    {
+      "name": "Community Events",
+      "owner": "Sam Okafor",
+      "status": "Blocked",
+      "recentActivity": "Waiting on venue confirmation for the spring meetup",
+      "priority": "Low",
+      "summary": "Building connections through regular sessions where contributors can share what they learn."
+    }
+  ]
+}
